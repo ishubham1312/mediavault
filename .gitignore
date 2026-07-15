@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Storage (runtime files)
+storage/videos/*
+storage/audio/*
+storage/temp/*
+!storage/videos/.gitkeep
+!storage/audio/.gitkeep
+!storage/temp/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
